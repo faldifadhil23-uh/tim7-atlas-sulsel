@@ -143,7 +143,7 @@ quarto render atlas_tim7.qmd --to html
 
 ## Deklarasi Penggunaan AI
 
-AI digunakan sebagai alat bantu untuk menyusun dan merevisi draf narasi, struktur dokumentasi, dan penyajian kode/visual. Tim bertanggung jawab memeriksa angka, menjalankan atau meninjau hasil, serta menentukan keputusan analisis dan interpretasi akhir. Setiap pernyataan kuantitatif pada README ini perlu dicocokkan kembali dengan workbook dan keluaran analisis sebelum repositori dipublikasikan.
+AI digunakan sebagai alat bantu untuk menyusun dan merevisi draf narasi, struktur dokumentasi, dan penyajian kode/visual. Tim bertanggung jawab memeriksa angka, menjalankan atau meninjau hasil, serta menentukan keputusan analisis dan interpretasi akhir. 
 
 ## Sumber Data
 
